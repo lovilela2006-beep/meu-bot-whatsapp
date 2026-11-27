@@ -44,7 +44,7 @@
 
 ```bash
 # 1. Clonar repositório
-git clone <seu-repo>
+git clone <https://github.com/lovilela2006-beep/meu-bot-whatsapp>
 cd Lulu bot ia 
 
 # 2. Instalar dependências
